@@ -95,7 +95,7 @@ delivery architecture, and the post-init split).
 
 ```bash
 make check        # verify uv + just are present
-just all          # fmt + lint + unit tests (the fast inner loop)
+just all          # fmt-check + lint + unit tests (run `just fmt` to auto-format)
 just test-all     # unit + integration (guard.sh subprocess tests)
 ```
 

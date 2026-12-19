@@ -51,6 +51,7 @@ clean:
 ci-local *args:
     #!/usr/bin/env bash
     set -euo pipefail
+    export UV_LOCKED=1
     dry_run=0
     for arg in "$@"; do
         case "$arg" in
